@@ -413,7 +413,7 @@ export const copy = {
       newsTitle: "校园新闻与活动",
       newsIntro: "按当前校区筛选近期内容，摘要由 Tropic Loop 整理，详情回到 JCU 官方页面。",
       allNews: "查看全部 JCU 新闻",
-      newsUpdated: "内容更新于 2026 年 11 月 15 日",
+      newsUpdated: "内容更新于 2026 年 11 月 26 日",
       exploreTitle: "从校园开始",
       exploreIntro: "官方校园信息、住宿与创新空间，一次找到正确入口。",
     },
@@ -521,7 +521,7 @@ export const copy = {
       newsTitle: "Campus news and events",
       newsIntro: "Recent stories are filtered by campus, summarised by Tropic Loop and linked back to the official JCU page.",
       allNews: "View all JCU news",
-      newsUpdated: "Content updated 15 November 2026",
+      newsUpdated: "Content updated 26 November 2026",
       exploreTitle: "Start with the campus",
       exploreIntro: "Official campus information, housing and innovation spaces with the right next link.",
     },
@@ -628,6 +628,16 @@ export const weeklyItems = [
 
 export const campusNews = [
   {
+    id: "jcu-2027-enrolment-opens",
+    campus: "both",
+    date: "2026-11-30",
+    dateLabel: { zh: "11 月 30 日开放 · 现场协助至 12 月 2 日", en: "Opens 30 Nov · on-campus help through 2 Dec" },
+    category: { zh: "2027 年选课", en: "2027 enrolment" },
+    title: { zh: "11 月 30 日开放 2027 年选课", en: "JCU 2027 enrolment opens on 30 November" },
+    summary: { zh: "开放后可在 MyStudent 选报 2027 年全年的科目。Cairns 和 Townsville 校区于 11 月 30 日至 12 月 2 日提供现场选课协助，请在 JCU 官方页面选择校区并报名。", en: "Once enrolment opens, you can select your subjects for all of 2027 in MyStudent. Cairns and Townsville offer on-campus enrolment help from 30 November to 2 December. Choose your campus and register on the JCU page." },
+    url: "https://www.jcu.edu.au/students/enrolment/enrol-online",
+  },
+  {
     id: "trimester-3-final-mystudent-withdrawal-2026",
     campus: "both",
     date: "2026-11-28",
@@ -656,16 +666,6 @@ export const campusNews = [
     title: { zh: "Let’s Lunch：免费午餐与同学交流", en: "Let’s Lunch: free lunch and student connection" },
     summary: { zh: "面向 JCU 当前学生的免费午餐与交流活动，地点在 Townsville Bebegu Yumba 校区 Building 143 Central Plaza。带上同学，或来认识新朋友。", en: "A free lunch and social break for current JCU students at Building 143, Central Plaza, Townsville Bebegu Yumba campus. Bring friends or come along to meet new people." },
     url: "https://www.jcu.edu.au/events/2026/november/lets-lunch",
-  },
-  {
-    id: "semester-2-exam-timetable-2026",
-    campus: "both",
-    date: "2026-11-07",
-    dateLabel: { zh: "时间表已发布 · 11 月 7–20 日考试", en: "Timetable published · exams 7–20 Nov" },
-    category: { zh: "Semester 2 考试安排", en: "Semester 2 exam planning" },
-    title: { zh: "Semester 2 个人考试时间表已发布", en: "Semester 2 personal exam timetable is now available" },
-    summary: { zh: "请检查 JCU 邮箱或 JCU Student App，确认考试日期、时间、校区、考场、考试条件与允许携带的材料。", en: "Check your JCU email or the JCU Student App and confirm each exam's date, time, campus, venue, conditions and permitted materials." },
-    url: "https://www.jcu.edu.au/students/assessment-and-results/formal-examinations/exam-dates-and-timetable",
   },
 ];
 
